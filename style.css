@@ -1,0 +1,302 @@
+
+/*Estilos general del body*/
+body {
+    background-color: bisque;
+}
+
+/*Estilos del nombre suelto*/
+.nombre {
+    padding-left: 30px;
+    text-align: left;
+    color: rgb(26, 4, 152);
+    font-family: cursive;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--skin-color);
+    margin-top: 40px;
+}
+
+/*Estilos del menu*/
+.menu {
+    list-style: none;
+    margin: 2px;
+    padding: 2px;
+    display: flex;
+    justify-content: right;
+    background-color: lightskyblue;
+    box-shadow: 0 4px 6px rgba(18, 9, 9, 0.26);
+    position: fixed;
+    top: 0;
+    width: 98%;
+    z-index: 100;
+}
+
+.menu li {
+
+    margin: 0 15px;
+}
+
+.menu a {
+    font-family: cursive;
+    text-decoration: none;
+    color: rgb(13, 12, 12);
+    font-size: 20px;
+    font-weight: bold;
+    padding: 0px 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #678cb3;
+    background-size: cover;
+    border-radius: 30px;
+}
+
+/*Estilos de inicio perfil*/
+.inicio {
+    background-color: rgb(162, 162, 162);
+    background-size: auto;
+    margin: 30px;
+    border-radius: 20px;
+    height: 100%;
+    text-align: left;
+    font-family: cursive;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.inicio .imagenPerfil {
+    margin: 10px;
+    border-radius: 80px;
+    height: 300px;
+    width: 300px;
+}
+.inicio .infoPersonal
+{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: black;
+    position: relative;
+    display: flexbox;
+    text-align: left;
+    margin-left: 4px;
+}
+.inicio .info span{
+    color: blue;
+    margin-left: 4px;
+}
+.inicio .disponible{
+
+    color: green;
+    margin-left: 4px;
+}
+
+/*Estilos de deMi*/
+.deMi {
+
+    background-color: rgb(162, 162, 162);
+    background-size: cover;
+    margin: 30px;
+    border-radius: 20px;
+    height: 100%;
+    text-align: left;
+    font-family: cursive;
+    font-size: 20px;
+    display: flex;
+    
+}
+
+.masDeMiTitulo {
+    font-family: cursive;
+    text-align: center;
+    font-size: 30px;
+    color: black;
+}
+
+.deMi .imagenP {
+    margin: 10px;
+    border-radius: 80px;
+    width: 300px;
+    height: 300px;
+}
+
+/*Estilos de tecnologia*/
+.tecnologias{
+    background-color: rgb(162, 162, 162);
+    background-size: 100%;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+    font-size: 20px;
+    font-family: cursive;
+    
+
+}
+
+.tecnologias h2{
+    text-align: left;
+    margin-left: 72px;
+}
+
+.tecnologias .logo
+{
+    width: 100px;
+    height: 100px;
+
+}
+.tecnologias .tecnologias-caja{
+    margin-left: 72px;
+}
+
+/*Estilos de proyectos*/
+.proyectos{
+    background-color: rgb(162, 162, 162);
+    background-size: 100%;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+    font-size: 20px;
+    font-family: cursive;
+    
+
+}
+
+.proyectos h2{
+    text-align: left;
+    margin-left: 72px;
+}
+
+.proyectos .proyectos-caja{
+    margin-left: 72px;
+    
+}
+
+.proyectos-caja span{
+    background-color: rgb(124, 124, 124);
+    margin-left: 20px;
+    text-align: right;
+    border-radius: 3px;
+}
+.proyectos .winForm{
+    width: 250px;
+    height: 180px;
+
+}
+.proyectos .goleadores{
+    width: 250px;
+    height: 150px;
+
+}
+
+.boton-enlace {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+.boton-enlace:hover {
+  background-color: #45a049;
+}
+
+/*Estilos de redes*/
+.redes{
+    background-color: rgb(162, 162, 162);
+    background-size: auto;
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+    font-size: 20px;
+    font-family: cursive;
+
+}
+.redes .listaRedes{
+    display: flex;
+}
+
+.redes img{
+
+    border-radius: 30px;
+    width: 100px;
+    height: 100px;
+    
+}
+.redes h2{
+    text-align: left;
+    margin-left: 72px;
+}
+
+.redes .redes-caja{
+    margin-left: 72px;
+}
+.redes .redes-caja:hover{
+    background-color: #767676;
+    border-radius: 20px;
+    background-size: cover;
+}
+
+/*Estilos del form de contacto*/
+.contacto{
+    width: 50%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: rgb(162, 162, 162);
+}
+
+.contacto div {
+    margin-bottom: 15px;
+}
+
+.contacto label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contacto input[type="text"],
+.contacto input[type="email"],
+
+.contacto textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: none;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/*Estilos del pie de Pagina*/
+.pie{
+    font-size: 20px;
+    text-align: center;
+}
+
+.pie p{
+    background-color: #cbcbcb;
+    color: var(--skin-color);
+}
